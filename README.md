@@ -18,6 +18,9 @@ A terminal-based live sports dashboard for NBA, NHL, AFL, and NFL scores, player
 ### 🎮 [Ultimate Naughts and Crosses](https://github.com/Browny01/ultimate-naughts-and-crosses)
 A browser-based version of Ultimate Naughts and Crosses built as a small game project.
 
+### 💿 [Vinyl Ranks](https://github.com/Browny01/vinyl-ranks)
+A dependency-free tier list maker for ranking albums, songs, or artists in S–F tiers. Search Apple's catalog, drag covers into tiers, save your list, and publish it to the community.
+
 ## Other Projects
 
 I also work on private and commercial projects including:
