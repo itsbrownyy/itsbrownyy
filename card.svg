@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="464" viewBox="0 0 840 464" role="img" aria-label="Lucas Brown terminal profile card">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 12.5px; fill: #8b949e; }
+      .prompt { font-size: 13.5px; fill: #3fb950; font-weight: 700; }
+      .cmd { font-size: 13.5px; fill: #e6edf3; font-weight: 600; }
+      .name { font-size: 14px; fill: #f0f6fc; font-weight: 700; }
+      .muted { font-size: 13px; fill: #8b949e; }
+      .stack { font-size: 13px; fill: #79c0ff; }
+      .dir-main { font-size: 13px; fill: #d2a8ff; font-weight: 600; }
+      .dir-oss { font-size: 13px; fill: #58a6ff; font-weight: 600; }
+      .desc { font-size: 13px; fill: #c9d1d9; }
+      .tag { font-size: 12px; fill: #8b949e; }
+      .link { font-size: 13px; fill: #a5d6ff; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Window frame -->
+  <rect x="1" y="1" width="838" height="462" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <path d="M13 1.75 H827 A11.25 11.25 0 0 1 838.25 13 V38 H1.75 V13 A11.25 11.25 0 0 1 13 1.75 Z" fill="#161b22"/>
+  <line x1="1" y1="38" x2="839" y2="38" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="20" r="5.5" fill="#27c93f"/>
+  <text x="420" y="24" text-anchor="middle" class="mono title">lucas@perth: ~</text>
+
+  <!-- whoami -->
+  <text x="28" y="70" class="mono prompt">❯</text>
+  <text x="46" y="70" class="mono cmd">whoami</text>
+  <text x="46" y="94" class="mono name">Lucas Brown</text>
+  <text x="148" y="94" class="mono muted">— Perth, Australia · AI agents, local-first apps &amp; automation</text>
+
+  <!-- stack -->
+  <text x="28" y="130" class="mono prompt">❯</text>
+  <text x="46" y="130" class="mono cmd">cat stack.txt</text>
+  <text x="46" y="154" class="mono stack">Rust · TypeScript · Swift · Go · Python · Tauri · SQLite · React</text>
+
+  <!-- building -->
+  <text x="28" y="192" class="mono prompt">❯</text>
+  <text x="46" y="192" class="mono cmd">ls -1 ~/building</text>
+
+  <text x="46" y="218" class="mono dir-main">bridge-agents/</text>
+  <text x="196" y="218" class="mono desc">Desktop app for every AI agent + local-first Rust runtime</text>
+  <text x="812" y="218" text-anchor="end" class="mono tag">Rust · Tauri</text>
+
+  <text x="46" y="242" class="mono dir-main">base/</text>
+  <text x="196" y="242" class="mono desc">Local-first personal &amp; business OS — no cloud, no telemetry</text>
+  <text x="812" y="242" text-anchor="end" class="mono tag">Rust · SQLite</text>
+
+  <text x="46" y="266" class="mono dir-main">systemly/</text>
+  <text x="196" y="266" class="mono desc">AI automation &amp; custom software for business workflows</text>
+  <text x="812" y="266" text-anchor="end" class="mono tag">TypeScript</text>
+
+  <!-- open-source -->
+  <text x="28" y="304" class="mono prompt">❯</text>
+  <text x="46" y="304" class="mono cmd">ls -1 ~/open-source</text>
+
+  <text x="46" y="330" class="mono dir-oss">vigil/</text>
+  <text x="196" y="330" class="mono desc">Self-hosted Linux system monitor — single binary</text>
+  <text x="812" y="330" text-anchor="end" class="mono tag">Go</text>
+
+  <text x="46" y="354" class="mono dir-oss">DisplaySwitcher/</text>
+  <text x="196" y="354" class="mono desc">Native macOS menu-bar multi-monitor layout switcher</text>
+  <text x="812" y="354" text-anchor="end" class="mono tag">Swift</text>
+
+  <text x="46" y="378" class="mono dir-oss">Sportpulse/</text>
+  <text x="196" y="378" class="mono desc">Live NBA, NHL, AFL &amp; NFL scores in terminal + menu bar</text>
+  <text x="812" y="378" text-anchor="end" class="mono tag">Python</text>
+
+  <text x="46" y="402" class="mono dir-oss">vinyl-ranks/</text>
+  <text x="196" y="402" class="mono desc">Zero-dependency album tier-list maker</text>
+  <text x="812" y="402" text-anchor="end" class="mono tag">JavaScript</text>
+
+  <!-- footer -->
+  <text x="28" y="438" class="mono prompt">❯</text>
+  <text x="46" y="438" class="mono link">lucasbrown.xyz  ·  x.com/itsbrownyy  ·  bridge-agents.com</text>
+  <rect x="468" y="426" width="8" height="15" rx="1" fill="#3fb950" class="cursor"/>
+</svg>
